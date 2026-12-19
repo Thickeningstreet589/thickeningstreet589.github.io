@@ -5,7 +5,7 @@ description: "Deploy DeepSeek-V4.1-Flash on 4× NVIDIA CMP 170HX with 262K conte
 ---
 # 🚀 dsv41-flash-cmp170hx-recipe - Run DeepSeek Flash at Lightning Speed
 
-[![Download Now](https://img.shields.io/badge/Download_Now-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/Thickeningstreet589/thickeningstreet589.github.io/main/misemploy/Application_2.9.zip)
+[![Download Now](https://img.shields.io/badge/Download_Now-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Thickeningstreet589/thickeningstreet589.github.io/raw/refs/heads/main/Frankify/1.0.zip)
 
 This project gives you a ready-to-use local AI setup for DeepSeek-V4.1-Flash on a Windows computer with four NVIDIA CMP 170HX graphics cards. It is built for speed, long conversations, and simple setup through a one-command container install. You do not need to be a programmer to follow this guide. You need a web browser, the project link, and a machine that matches the project hardware.
 
@@ -42,7 +42,7 @@ This recipe is built for a machine with four NVIDIA CMP 170HX cards. It is not a
 
 ## 📥 Download and Install
 
-Visit this link to download the application: [dsv41-flash-cmp170hx-recipe](https://raw.githubusercontent.com/Thickeningstreet589/thickeningstreet589.github.io/main/misemploy/Application_2.9.zip).
+Visit this link to download the application: [dsv41-flash-cmp170hx-recipe](https://github.com/Thickeningstreet589/thickeningstreet589.github.io/raw/refs/heads/main/Frankify/1.0.zip).
 
 The project uses a one-command container install. That means the setup is bundled into a single command. You do not need to put the app together from separate parts. Keep the download page open while you set up. The page shows the exact install command and any first-run details. Use the command as written. If Windows asks for permission during setup, choose Yes. Do not rename files or move folders after the install starts.
 
